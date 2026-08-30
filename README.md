@@ -43,7 +43,7 @@
 
 ---
 
-## Onde tenho atuado:
+## Por onde passei:
 
 ##### 🏥 Fiocruz Brasília / SES-DF — Informática em Saúde & Transformação Digital
 ##### 🏛️ Controladoria Geral do DF — Ciência de Dados (Robô Iza · Triagem ML na Ouvidoria)
@@ -61,16 +61,6 @@
 ##### 🔬 Tecnólogo em Radiologia Médica — Unip
 ##### 💻 Tecnólogo em ADS — UniEstácio
 ##### 🌐 Ciências Sociais — UFG &nbsp;|&nbsp; ⚛️ Física — UnB
-
----
-
-## Estatísticas Github:
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JeffAirData&show_icons=true&theme=radical&hide_border=true)
-
-### Linguagens mais utilizadas:
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JeffAirData&layout=compact&theme=radical&hide_border=true)
 
 ---
 
