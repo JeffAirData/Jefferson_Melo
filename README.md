@@ -43,7 +43,7 @@
 
 ---
 
-## Por onde passei:
+## Trabalhos:
 
 ##### 🏥 Fiocruz Brasília / SES-DF — Informática em Saúde & Transformação Digital
 ##### 🏛️ Controladoria Geral do DF — Ciência de Dados (Robô Iza · Triagem ML na Ouvidoria)
