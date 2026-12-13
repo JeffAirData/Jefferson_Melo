@@ -59,7 +59,7 @@
 ##### 📚 MBA em Data Analytics 360 *(em curso)* — Xperiun
 ##### 📚 Pós-Graduação em Data Science *(em curso)* — UNIPDS / Uni Anhanguera
 ##### 🔬 Tecnólogo em Radiologia Médica — Unip
-##### 💻 Tecnólogo em ADS — UniEstácio
+##### 💻 Tecnólogo em Análise e Desenvolvimento de Sistemas — UniEstácio
 ##### 🌐 Ciências Sociais — UFG &nbsp;|&nbsp; ⚛️ Física — UnB
 
 ---
